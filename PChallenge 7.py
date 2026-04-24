@@ -1,7 +1,7 @@
 ##Claudia S. Dominguez April 25 2026
 # This program generates a list of numbers.
 # The key is the number, and the value is the number multiplied by itself.
-# The amount of numbers is determined by the user. ##Cambio
+# The amount of numbers is determined by the user. ##Cambio2
 
 def num():
     numbers = {}
